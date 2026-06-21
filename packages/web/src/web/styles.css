@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-cream: #FFF9F5;
+  --color-cream-deep: #FFEBF0;
+  --color-beige: #FFF0E6;
+  --color-green: #14B8A6;
+  --color-green-deep: #0D9488;
+  --color-gold: #FFD93D;
+  --color-gold-soft: #FFE680;
+  --color-ink: #1F2937;
+  --color-ink-soft: #6B7280;
+  --color-coral: #FF6B6B;
+  --color-turquoise: #2DD4BF;
+  --color-yellow: #FFD93D;
+  --color-purple: #B88DD9;
+
+  --font-display: "Fraunces", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+:root {
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-beige);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-display); }
+  .text-balance { text-wrap: balance; }
+  .shadow-soft { box-shadow: 0 8px 30px rgba(46,42,36,0.06); }
+  .shadow-soft-lg { box-shadow: 0 18px 50px rgba(46,42,36,0.10); }
+  .gradient-vibrant { background: linear-gradient(135deg, rgba(45, 212, 191, 0.05) 0%, rgba(255, 107, 107, 0.05) 50%, rgba(184, 141, 217, 0.05) 100%); }
+}
+
+/* scrollbar oculto para carrosséis */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
